@@ -1,0 +1,40 @@
+[project]
+name = "trangen"
+version = "1.8.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "defusedxml>=0.7.1",
+    "fr-core-news-sm",
+    "google-api-python-client>=2.172.0",
+    "google-auth-httplib2>=0.2.0",
+    "google-auth-oauthlib>=1.2.2",
+    "google-genai>=1.21.0",
+    "pydantic>=2.11.7",
+    "python-dotenv>=1.1.0",
+    "regex>=2024.11.6",
+    "spacy>=3.8.7",
+    "streamlit>=1.46.0",
+]
+
+[dependency-groups]
+dev = ["pyright>=1.1.402", "types-defusedxml>=0.7.0.20250516"]
+
+[tool.pyright]
+typeCheckingMode = "strict"
+exclude = ["**/__pycache__"]
+# reportUnusedCallResult = false
+# reportUnknownMemberType = false
+
+[tool.ruff]
+lint.select = ["ALL"]
+lint.ignore = [
+    "D",      # ignore missing docs
+    "COM",    # flake8-commas
+    "TRY003",
+    "EM101",
+]
+
+[tool.uv.sources]
+fr-core-news-sm = { url = "https://github.com/explosion/spacy-models/releases/download/fr_core_news_sm-3.8.0/fr_core_news_sm-3.8.0-py3-none-any.whl" }
