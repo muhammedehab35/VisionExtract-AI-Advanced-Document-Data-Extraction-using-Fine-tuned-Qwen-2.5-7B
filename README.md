@@ -75,7 +75,7 @@ storage and sped up product distribution...
 <td colspan="2">
 
 **French Magazine Layout**
-<img src="Assets/french_magazine_bleus.jpg" alt="French Magazine" width="100%"/>
+<img src="Assets/Screenshot (333).png" alt="French Magazine" width="100%"/>
 *Complex magazine spread about French World Cup team with mixed content types*
 
 **Extracted Structure:**
