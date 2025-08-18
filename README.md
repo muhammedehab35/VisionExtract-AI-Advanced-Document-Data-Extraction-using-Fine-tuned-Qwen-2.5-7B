@@ -13,8 +13,9 @@
 > High-performance multimodal AI system for automated document processing with 87.3% extraction accuracy and sub-3-second processing time.
 
 <div align="center">
-  <img src="Assets/visionextract_banner.png" alt="VisionExtract AI Banner" width="800"/>
-  <p><em>Processing documents across languages, scripts, and formats with state-of-the-art accuracy</em></p>
+  <h1>🚀 VisionExtract AI</h1>
+  <p><strong>Advanced Document Data Extraction using Fine-tuned Qwen 2.5 7B</strong></p>
+  <p><em>87.3% Accuracy • 2.3s Speed • 25+ Languages</em></p>
 </div>
 
 ## 🌟 Key Features
