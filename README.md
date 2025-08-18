@@ -13,7 +13,7 @@
 > High-performance multimodal AI system for automated document processing with 87.3% extraction accuracy and sub-3-second processing time.
 
 <div align="center">
-  <img src="docs/images/visionextract_banner.png" alt="VisionExtract AI Banner" width="800"/>
+  <img src="Assets/visionextract_banner.png" alt="VisionExtract AI Banner" width="800"/>
   <p><em>Processing documents across languages, scripts, and formats with state-of-the-art accuracy</em></p>
 </div>
 
@@ -40,7 +40,7 @@ Our VisionExtract AI system excels at processing diverse document types across m
 <td width="50%">
 
 **English Handwritten Text**
-<img src="docs/images/handwritten_walmart_analysis.jpg" alt="Handwritten Analysis" width="100%"/>
+<img src="Assets/handwritten_walmart_analysis.jpg" alt="Handwritten Analysis" width="100%"/>
 *Business strategy analysis in cursive handwriting*
 
 **Extracted Content:**
@@ -57,7 +57,7 @@ storage and sped up product distribution...
 <td width="50%">
 
 **Classical Chinese Text**
-<img src="docs/images/chinese_classical_luoshi.jpg" alt="Chinese Classical" width="100%"/>
+<img src="Assets/chinese_classical_luoshi.jpg" alt="Chinese Classical" width="100%"/>
 *Traditional Chinese from Lüshi Chunqiu (呂氏春秋)*
 
 **Extracted Content:**
@@ -74,7 +74,7 @@ storage and sped up product distribution...
 <td colspan="2">
 
 **French Magazine Layout**
-<img src="docs/images/french_magazine_bleus.jpg" alt="French Magazine" width="100%"/>
+<img src="Assets/french_magazine_bleus.jpg" alt="French Magazine" width="100%"/>
 *Complex magazine spread about French World Cup team with mixed content types*
 
 **Extracted Structure:**
@@ -113,7 +113,7 @@ storage and sped up product distribution...
 <td width="33%">
 
 **Business Documents**
-<img src="docs/images/sample_invoice.jpg" alt="Invoice Sample" width="100%"/>
+<img src="Assets/sample_invoice.jpg" alt="Invoice Sample" width="100%"/>
 *Invoices, contracts, receipts*
 - Accuracy: 92.4%
 - Fields: Dates, amounts, entities
@@ -123,7 +123,7 @@ storage and sped up product distribution...
 <td width="33%">
 
 **Technical Content**
-<img src="docs/images/sample_diagram.jpg" alt="Technical Diagram" width="100%"/>
+<img src="Assets/sample_diagram.jpg" alt="Technical Diagram" width="100%"/>
 *Charts, diagrams, schematics*
 - Accuracy: 83.2%
 - Fields: Labels, data, annotations
@@ -133,7 +133,7 @@ storage and sped up product distribution...
 <td width="33%">
 
 **Historical Texts**
-<img src="docs/images/sample_manuscript.jpg" alt="Historical Manuscript" width="100%"/>
+<img src="Assets/sample_manuscript.jpg" alt="Historical Manuscript" width="100%"/>
 *Manuscripts, archives, literature*
 - Accuracy: 82.8%
 - Fields: Full text, metadata
@@ -156,7 +156,7 @@ storage and sped up product distribution...
 </tr>
 <tr>
 <td>
-<img src="docs/images/messy_handwritten.jpg" alt="Messy Handwriting" width="300"/>
+<img src="Assets/messy_handwritten.jpg" alt="Messy Handwriting" width="300"/>
 <br><em>Low-quality handwritten notes</em>
 </td>
 <td>
@@ -187,58 +187,47 @@ storage and sped up product distribution...
 ## 📂 Repository Structure
 
 ```
-visionextract-ai/
-├── docs/
-│   ├── images/                     # Sample images and examples
-│   │   ├── handwritten_walmart_analysis.jpg
-│   │   ├── chinese_classical_luoshi.jpg
-│   │   ├── french_magazine_bleus.jpg
-│   │   ├── sample_invoice.jpg
-│   │   ├── sample_diagram.jpg
-│   │   └── visionextract_banner.png
-│   ├── api_documentation.md
-│   └── deployment_guide.md
-├── src/
-│   ├── visionextract/
-│   │   ├── models/                 # Model implementations
-│   │   ├── training/               # Training scripts
-│   │   ├── api/                    # FastAPI application
-│   │   └── utils/                  # Utility functions
-├── examples/
-│   ├── notebooks/                  # Jupyter notebooks
-│   ├── sample_documents/           # Test documents
-│   └── scripts/                    # Example scripts
-├── tests/                          # Test suite
-├── docker/                         # Docker configurations
-├── kubernetes/                     # K8s deployment files
-├── requirements.txt
-├── requirements-dev.txt
-├── Dockerfile
-├── docker-compose.yml
-└── README.md
+VisionExtract-AI-Advanced-Document-Data-Extraction-using-Fine-tuned-Qwen-2.5-7B/
+├── Assets/                         # Image assets and examples
+│   ├── handwritten_walmart_analysis.jpg
+│   ├── chinese_classical_luoshi.jpg
+│   ├── french_magazine_bleus.jpg
+│   └── sample_documents/
+├── gens/                          # Generated content and outputs
+├── pages/                         # Documentation pages
+├── scripts/                       # Utility and deployment scripts
+├── typings/googleapiclient/       # Type definitions
+├── utils/                         # Utility functions and helpers
+├── .DS_Store
+├── .dockerignore                  # Docker ignore file
+├── .gitignore                     # Git ignore patterns
+├── .python-version               # Python version specification
+├── Dockerfile                    # Docker container configuration
+├── README.md                     # This file
+├── Transition_Generator.py       # Transition generation script
+├── nginx.conf                    # Nginx configuration
+├── pyproject.toml                # Project configuration
+├── requirements.txt              # Python dependencies
+└── transitions.json              # Transition configurations
 ```
 
 ### 📷 Image Assets
 
-To see the visual examples mentioned in this README, ensure you have the following images in your `docs/images/` directory:
+The visual examples referenced in this README are located in the `Assets/` directory:
 
-- `handwritten_walmart_analysis.jpg` - Sample handwritten business analysis
-- `chinese_classical_luoshi.jpg` - Classical Chinese text example
-- `french_magazine_bleus.jpg` - French sports magazine layout
-- `sample_invoice.jpg` - Business invoice example
-- `sample_diagram.jpg` - Technical diagram sample
-- `sample_manuscript.jpg` - Historical manuscript
-- `messy_handwritten.jpg` - Low-quality handwriting example
-- `visionextract_banner.png` - Project banner image
+- `Assets/handwritten_walmart_analysis.jpg` - Sample handwritten business analysis
+- `Assets/chinese_classical_luoshi.jpg` - Classical Chinese text example  
+- `Assets/french_magazine_bleus.jpg` - French sports magazine layout
+- `Assets/sample_documents/` - Additional document examples
 
-You can download sample images from our [documentation repository](https://github.com/yourorg/visionextract-docs) or create your own following the examples shown in this README.
+All images shown in this documentation are real examples processed by our VisionExtract AI system.
 
 ## 🚀 Quick Start
 
 ### Prerequisites
 
 - Python 3.10+
-- CUDA 11.8+ (for GPU acceleration)
+- CUDA 11.8+ (for GPU acceleration)  
 - Docker (for containerized deployment)
 - 16GB+ RAM (32GB recommended)
 - NVIDIA GPU with 8GB+ VRAM
@@ -247,8 +236,8 @@ You can download sample images from our [documentation repository](https://githu
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourorg/visionextract-ai.git
-cd visionextract-ai
+git clone https://github.com/muhammedehab35/VisionExtract-AI-Advanced-Document-Data-Extraction-using-Fine-tuned-Qwen-2.5-7B.git
+cd VisionExtract-AI-Advanced-Document-Data-Extraction-using-Fine-tuned-Qwen-2.5-7B
 
 # Create virtual environment
 python -m venv visionextract-env
@@ -282,13 +271,13 @@ print("Handwritten Text:", result["extracted_text"])
 ```
 
 <div align="center">
-  <img src="docs/images/handwritten_sample.jpg" alt="Handwritten Business Analysis" width="600"/>
+  <img src="Assets/handwritten_sample.jpg" alt="Handwritten Business Analysis" width="600"/>
   <p><em>Example 1: Handwritten business analysis with strategic insights</em></p>
 </div>
 
 ```python
 # Example 2: Chinese classical text
-image = Image.open("chinese_classical.jpg")
+image = Image.open("Assets/chinese_classical.jpg")
 result = extractor.extract(
     image=image,
     extraction_type="text",
@@ -300,13 +289,13 @@ print("Chinese Text:", result["extracted_text"])
 ```
 
 <div align="center">
-  <img src="docs/images/chinese_classical_sample.jpg" alt="Classical Chinese Text" width="600"/>
+  <img src="Assets/chinese_classical_sample.jpg" alt="Classical Chinese Text" width="600"/>
   <p><em>Example 2: Classical Chinese text from Lüshi Chunqiu with musical theory content</em></p>
 </div>
 
 ```python
 # Example 3: French magazine layout
-image = Image.open("french_magazine.jpg")
+image = Image.open("Assets/french_magazine.jpg")
 result = extractor.extract(
     image=image,
     extraction_type="comprehensive",
@@ -318,7 +307,7 @@ print("French Content:", result)
 ```
 
 <div align="center">
-  <img src="docs/images/french_magazine_sample.jpg" alt="French Sports Magazine" width="700"/>
+  <img src="Assets/french_magazine_sample.jpg" alt="French Sports Magazine" width="700"/>
   <p><em>Example 3: French sports magazine with complex layout, images, and infographics</em></p>
 </div>
 
@@ -333,8 +322,8 @@ pip install visionextract-ai
 ### Option 2: From Source
 
 ```bash
-git clone https://github.com/yourorg/visionextract-ai.git
-cd visionextract-ai
+git clone https://github.com/muhammedehab35/VisionExtract-AI-Advanced-Document-Data-Extraction-using-Fine-tuned-Qwen-2.5-7B.git
+cd VisionExtract-AI-Advanced-Document-Data-Extraction-using-Fine-tuned-Qwen-2.5-7B
 pip install -r requirements.txt
 pip install -e .
 ```
@@ -432,14 +421,14 @@ print(result["extracted_text"])
 ```
 
 <div align="center">
-  <img src="docs/images/handwritten_business_analysis.jpg" alt="Handwritten Business Analysis" width="650"/>
+  <img src="Assets/handwritten_business_analysis.jpg" alt="Handwritten Business Analysis" width="650"/>
   <p><em>Handwritten business strategy analysis with clear cursive writing</em></p>
 </div>
 
 #### Example 2: Classical Chinese Text
 ```python
 # Process traditional Chinese documents
-image = Image.open("chinese_classical.jpg")
+image = Image.open("Assets/chinese_classical.jpg")
 result = extractor.extract(
     image=image,
     language="zh-classical",
@@ -453,14 +442,14 @@ print(result["extracted_text"])
 ```
 
 <div align="center">
-  <img src="docs/images/chinese_classical_text.jpg" alt="Classical Chinese Document" width="600"/>
+  <img src="Assets/chinese_classical_text.jpg" alt="Classical Chinese Document" width="600"/>
   <p><em>Classical Chinese text from Lüshi Chunqiu with traditional characters and musical theory content</em></p>
 </div>
 
 #### Example 3: French Magazine Layout
 ```python
 # Process complex magazine layouts
-image = Image.open("french_magazine.jpg")
+image = Image.open("Assets/french_magazine.jpg")
 result = extractor.extract(
     image=image,
     language="fr",
@@ -484,7 +473,7 @@ print(result)
 ```
 
 <div align="center">
-  <img src="docs/images/french_sports_magazine.jpg" alt="French Sports Magazine" width="750"/>
+  <img src="Assets/french_sports_magazine.jpg" alt="French Sports Magazine" width="750"/>
   <p><em>French sports magazine spread with complex layout, multiple columns, images, and infographics about World Cup</em></p>
 </div>
 
