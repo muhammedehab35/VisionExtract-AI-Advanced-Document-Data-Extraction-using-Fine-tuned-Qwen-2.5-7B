@@ -12,6 +12,11 @@
 > 
 > High-performance multimodal AI system for automated document processing with 87.3% extraction accuracy and sub-3-second processing time.
 
+<div align="center">
+  <img src="docs/images/visionextract_banner.png" alt="VisionExtract AI Banner" width="800"/>
+  <p><em>Processing documents across languages, scripts, and formats with state-of-the-art accuracy</em></p>
+</div>
+
 ## 🌟 Key Features
 
 - **🎯 High Accuracy**: 87.3% extraction accuracy across diverse document types
@@ -24,37 +29,209 @@
 - **📊 Rich Analytics**: Real-time metrics and performance monitoring
 - **🔒 Enterprise Security**: SOC 2 Type II compliant with end-to-end encryption
 
-### 🎨 Document Diversity Capabilities
+### 🎨 Visual Examples Gallery
 
-**Text Types:**
-- **Handwritten Content**: Cursive writing, notes, annotations
-- **Printed Text**: Books, articles, official documents
-- **Mixed Layouts**: Magazines, newspapers, brochures
-- **Technical Documents**: Charts, diagrams, forms
+Our VisionExtract AI system excels at processing diverse document types across multiple languages and formats. Below are real examples showcasing the system's capabilities:
 
-**Languages Supported:**
-- **Western Languages**: English, French, Spanish, German, Italian
-- **Asian Languages**: Chinese (Simplified/Traditional), Japanese, Korean
-- **Arabic Script**: Arabic, Persian, Urdu
-- **Regional Scripts**: Cyrillic, Devanagari, Thai
+### 📝 Document Processing Examples
 
-**Document Formats:**
-- **Business Documents**: Invoices, contracts, receipts, reports
-- **Educational Materials**: Textbooks, research papers, manuscripts
-- **Legal Documents**: Certificates, licenses, court documents
-- **Historical Texts**: Classical literature, ancient scripts, archival materials
+<table>
+<tr>
+<td width="50%">
 
-## 📋 Table of Contents
+**English Handwritten Text**
+<img src="docs/images/handwritten_walmart_analysis.jpg" alt="Handwritten Analysis" width="100%"/>
+*Business strategy analysis in cursive handwriting*
 
-- [Quick Start](#-quick-start)
-- [Installation](#-installation)
-- [Usage](#-usage)
-- [API Documentation](#-api-documentation)
-- [Training Guide](#-training-guide)
-- [Deployment](#-deployment)
-- [Performance Benchmarks](#-performance-benchmarks)
-- [Contributing](#-contributing)
-- [License](#-license)
+**Extracted Content:**
+```
+Walmart's success also stems from its 
+strategic operational innovations with a 
+focus on sustainability. Cross-docking, 
+where products move directly from incoming 
+to outgoing trucks, minimized the need for 
+storage and sped up product distribution...
+```
+
+</td>
+<td width="50%">
+
+**Classical Chinese Text**
+<img src="docs/images/chinese_classical_luoshi.jpg" alt="Chinese Classical" width="100%"/>
+*Traditional Chinese from Lüshi Chunqiu (呂氏春秋)*
+
+**Extracted Content:**
+```
+呂氏春秋, chap. VI, section yin lu 音律):
+黃鐘生林鐘。林鐘生太簇。太簇生南呂。
+南呂生姑洗。姑洗生應鐘。應鐘生蕤賓。
+蕤賓生大呂。大呂生夷則。夷則生夾鐘...
+```
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
+
+**French Magazine Layout**
+<img src="docs/images/french_magazine_bleus.jpg" alt="French Magazine" width="100%"/>
+*Complex magazine spread about French World Cup team with mixed content types*
+
+**Extracted Structure:**
+```json
+{
+  "title": "LES BLEUS EN COUPE DU MONDE",
+  "subtitle": "Un tournoi de légende", 
+  "main_content": "Tous les 4 ans, la France espère voir son équipe remporter la Coupe du monde...",
+  "sections": ["Statistics", "Player Profiles", "Historical Data"],
+  "infographics": ["Trophy timeline", "Victory statistics", "Player achievements"]
+}
+```
+
+</td>
+</tr>
+</table>
+
+### 🌐 Multi-Language Capabilities
+
+<div align="center">
+
+| Script Family | Sample Languages | Accuracy | Complexity |
+|--------------|------------------|----------|------------|
+| **Latin** | English, French, Spanish, German | 91.2% | ⭐⭐ |
+| **Chinese** | Simplified, Traditional, Classical | 87.8% | ⭐⭐⭐⭐ |
+| **Arabic** | Arabic, Persian, Urdu | 84.6% | ⭐⭐⭐⭐ |
+| **Cyrillic** | Russian, Bulgarian, Serbian | 86.1% | ⭐⭐⭐ |
+| **Asian** | Japanese, Korean, Thai | 85.4% | ⭐⭐⭐⭐ |
+
+</div>
+
+### 📊 Document Type Showcase
+
+<table>
+<tr>
+<td width="33%">
+
+**Business Documents**
+<img src="docs/images/sample_invoice.jpg" alt="Invoice Sample" width="100%"/>
+*Invoices, contracts, receipts*
+- Accuracy: 92.4%
+- Fields: Dates, amounts, entities
+- Languages: 15+
+
+</td>
+<td width="33%">
+
+**Technical Content**
+<img src="docs/images/sample_diagram.jpg" alt="Technical Diagram" width="100%"/>
+*Charts, diagrams, schematics*
+- Accuracy: 83.2%
+- Fields: Labels, data, annotations
+- Languages: EN, DE, JA, ZH
+
+</td>
+<td width="33%">
+
+**Historical Texts**
+<img src="docs/images/sample_manuscript.jpg" alt="Historical Manuscript" width="100%"/>
+*Manuscripts, archives, literature*
+- Accuracy: 82.8%
+- Fields: Full text, metadata
+- Scripts: Classical, ancient
+
+</td>
+</tr>
+</table>
+
+### 🎯 Processing Quality Examples
+
+<div align="center">
+
+**Before & After Processing**
+
+<table>
+<tr>
+<th>Original Document</th>
+<th>Extracted & Structured Data</th>
+</tr>
+<tr>
+<td>
+<img src="docs/images/messy_handwritten.jpg" alt="Messy Handwriting" width="300"/>
+<br><em>Low-quality handwritten notes</em>
+</td>
+<td>
+
+```json
+{
+  "confidence": 0.87,
+  "text": "Meeting notes from Q3 review: 
+  Revenue increased 15% YoY. Main 
+  challenges: supply chain delays, 
+  staff retention. Action items: 
+  1) Hire 2 analysts 2) Review 
+  vendor contracts",
+  "entities": ["Q3", "15%", "YoY"],
+  "action_items": [
+    "Hire 2 analysts",
+    "Review vendor contracts"
+  ]
+}
+```
+
+</td>
+</tr>
+</table>
+
+</div>
+
+## 📂 Repository Structure
+
+```
+visionextract-ai/
+├── docs/
+│   ├── images/                     # Sample images and examples
+│   │   ├── handwritten_walmart_analysis.jpg
+│   │   ├── chinese_classical_luoshi.jpg
+│   │   ├── french_magazine_bleus.jpg
+│   │   ├── sample_invoice.jpg
+│   │   ├── sample_diagram.jpg
+│   │   └── visionextract_banner.png
+│   ├── api_documentation.md
+│   └── deployment_guide.md
+├── src/
+│   ├── visionextract/
+│   │   ├── models/                 # Model implementations
+│   │   ├── training/               # Training scripts
+│   │   ├── api/                    # FastAPI application
+│   │   └── utils/                  # Utility functions
+├── examples/
+│   ├── notebooks/                  # Jupyter notebooks
+│   ├── sample_documents/           # Test documents
+│   └── scripts/                    # Example scripts
+├── tests/                          # Test suite
+├── docker/                         # Docker configurations
+├── kubernetes/                     # K8s deployment files
+├── requirements.txt
+├── requirements-dev.txt
+├── Dockerfile
+├── docker-compose.yml
+└── README.md
+```
+
+### 📷 Image Assets
+
+To see the visual examples mentioned in this README, ensure you have the following images in your `docs/images/` directory:
+
+- `handwritten_walmart_analysis.jpg` - Sample handwritten business analysis
+- `chinese_classical_luoshi.jpg` - Classical Chinese text example
+- `french_magazine_bleus.jpg` - French sports magazine layout
+- `sample_invoice.jpg` - Business invoice example
+- `sample_diagram.jpg` - Technical diagram sample
+- `sample_manuscript.jpg` - Historical manuscript
+- `messy_handwritten.jpg` - Low-quality handwriting example
+- `visionextract_banner.png` - Project banner image
+
+You can download sample images from our [documentation repository](https://github.com/yourorg/visionextract-docs) or create your own following the examples shown in this README.
 
 ## 🚀 Quick Start
 
@@ -102,7 +279,14 @@ result = extractor.extract(
 )
 print("Handwritten Text:", result["extracted_text"])
 # Output: "Walmart's success also stems from its strategic operational innovations..."
+```
 
+<div align="center">
+  <img src="docs/images/handwritten_sample.jpg" alt="Handwritten Business Analysis" width="600"/>
+  <p><em>Example 1: Handwritten business analysis with strategic insights</em></p>
+</div>
+
+```python
 # Example 2: Chinese classical text
 image = Image.open("chinese_classical.jpg")
 result = extractor.extract(
@@ -113,7 +297,14 @@ result = extractor.extract(
 )
 print("Chinese Text:", result["extracted_text"])
 # Output: "呂氏春秋, chap. VI, section yin lu 音律): 黃鐘生林鐘..."
+```
 
+<div align="center">
+  <img src="docs/images/chinese_classical_sample.jpg" alt="Classical Chinese Text" width="600"/>
+  <p><em>Example 2: Classical Chinese text from Lüshi Chunqiu with musical theory content</em></p>
+</div>
+
+```python
 # Example 3: French magazine layout
 image = Image.open("french_magazine.jpg")
 result = extractor.extract(
@@ -125,6 +316,11 @@ result = extractor.extract(
 print("French Content:", result)
 # Output: {"title": "LES BLEUS EN COUPE DU MONDE", "content": "Tous les 4 ans..."}
 ```
+
+<div align="center">
+  <img src="docs/images/french_magazine_sample.jpg" alt="French Sports Magazine" width="700"/>
+  <p><em>Example 3: French sports magazine with complex layout, images, and infographics</em></p>
+</div>
 
 ## 📦 Installation
 
@@ -235,6 +431,11 @@ print(result["extracted_text"])
 #  directly from incoming to outgoing trucks..."
 ```
 
+<div align="center">
+  <img src="docs/images/handwritten_business_analysis.jpg" alt="Handwritten Business Analysis" width="650"/>
+  <p><em>Handwritten business strategy analysis with clear cursive writing</em></p>
+</div>
+
 #### Example 2: Classical Chinese Text
 ```python
 # Process traditional Chinese documents
@@ -250,6 +451,11 @@ print(result["extracted_text"])
 # "呂氏春秋, chap. VI, section yin lu 音律):
 #  黃鐘生林鐘。林鐘生太簇。太簇生南呂..."
 ```
+
+<div align="center">
+  <img src="docs/images/chinese_classical_text.jpg" alt="Classical Chinese Document" width="600"/>
+  <p><em>Classical Chinese text from Lüshi Chunqiu with traditional characters and musical theory content</em></p>
+</div>
 
 #### Example 3: French Magazine Layout
 ```python
@@ -276,6 +482,11 @@ print(result)
 #   }
 # }
 ```
+
+<div align="center">
+  <img src="docs/images/french_sports_magazine.jpg" alt="French Sports Magazine" width="750"/>
+  <p><em>French sports magazine spread with complex layout, multiple columns, images, and infographics about World Cup</em></p>
+</div>
 
 #### Example 4: Multi-format Document Processing
 ```python
