@@ -41,7 +41,7 @@ Our VisionExtract AI system excels at processing diverse document types across m
 <td width="50%">
 
 **English Handwritten Text**
-<img src="Assets/handwritten_walmart_analysis.jpg" alt="Handwritten Analysis" width="100%"/>
+<img src="Assets/Screenshot (331).png" alt="Handwritten Analysis" width="100%"/>
 *Business strategy analysis in cursive handwriting*
 
 **Extracted Content:**
