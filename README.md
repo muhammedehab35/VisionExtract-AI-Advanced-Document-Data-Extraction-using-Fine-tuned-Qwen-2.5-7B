@@ -58,7 +58,7 @@ storage and sped up product distribution...
 <td width="50%">
 
 **Classical Chinese Text**
-<img src="Assets/chinese_classical_luoshi.jpg" alt="Chinese Classical" width="100%"/>
+<img src="Assets/Screenshot (332).png" alt="Chinese Classical" width="100%"/>
 *Traditional Chinese from Lüshi Chunqiu (呂氏春秋)*
 
 **Extracted Content:**
